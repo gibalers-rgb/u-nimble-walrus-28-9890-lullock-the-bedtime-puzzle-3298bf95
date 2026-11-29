@@ -1,0 +1,41 @@
+/* Lullock's page: a dark, quiet frame around the canvas. Nothing moves
+   here except the game itself. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #14162e;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.stage {
+  width: min(960px, 96vw);
+  padding: 18px 0 8px;
+  text-align: center;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  cursor: grab;
+  touch-action: none;
+}
+
+canvas:active { cursor: grabbing; }
+
+.keys {
+  margin: 10px 0 0;
+  color: #8d88b0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
